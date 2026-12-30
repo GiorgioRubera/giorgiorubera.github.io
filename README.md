@@ -7,4 +7,4 @@ Sito statico in HTML, CSS e JavaScript, senza passaggi di build.
 - `css/style.css`: colori e tipografia.
 - `assets/img`: immagini.
 
-Per pubblicarlo su GitHub Pages: carica questi file nella radice del repository, poi Settings > Pages > Deploy from a branch > main.
+Online su https://giorgiorubera.github.io/. Ogni modifica caricata su `main` va online da sola in pochi minuti.
