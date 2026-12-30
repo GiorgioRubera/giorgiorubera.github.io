@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Giorgio Rubera, video e foto di sport</title>
+<meta name="claude:search" content="Portfolio di Giorgio Rubera, videomaker sportivo a Udine. Home chiara con una grande frase, ritratto in bianco e nero, griglia nera dei lavori, pagine progetto con video, foto e thumbnail, versione italiana e inglese.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Videomaker a Udine. Video, foto e grafica per squadre e atleti.">
+<meta property="og:title" content="Giorgio Rubera, video e foto di sport">
+<meta property="og:description" content="Video, foto e grafica per squadre e atleti.">
+<meta property="og:image" content="assets/img/cover-apu.jpg">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar"><div class="row">
+  <a class="name" href="#home"><i class="rv" aria-hidden="true"></i>Giorgio Rubera</a>
+  <nav aria-label="Principale">
+    <a href="#lavori" data-t="work">Lavori</a>
+    <a href="#chi-sono" data-t="about">Chi sono</a>
+    <a href="#contatti" data-t="contact">Contatti</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Lingua / Language">
+    <button type="button" data-lang="it" aria-pressed="true">IT</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</div></header>
+
+<main id="site">
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1><span data-t="h1a">Dal 2024 trasformo idee in realtà concrete</span> <span class="soft" data-t="h1b">nel mondo dello sport.</span></h1>
+      <p><a class="line" href="#lavori" data-t="see">Guarda i lavori</a></p>
+    </div>
+    <div class="portrait"><img src="assets/img/giorgio.jpg" width="1620" height="1800" alt="Giorgio Rubera a bordo campo con la videocamera"></div>
+  </section>
+
+  <section class="work" id="lavori">
+    <h2 data-t="work">Lavori</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="about" id="chi-sono">
+    <h2 data-t="about">Chi sono</h2>
+    <div id="folds"></div>
+    <div class="with">
+      <h3>Worked With</h3>
+      <ul class="logos" id="teams"></ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contatti">
+    <h2 data-t="cta">Hai una squadra, un atleta o un'idea da filmare?</h2>
+    <ul id="links"></ul>
+    <p data-t="rights">Giorgio Rubera, © 2027. Tutti i diritti riservati.</p>
+  </section>
+</main>
+
+<main id="project" hidden tabindex="-1"></main>
+
+<dialog id="box" aria-label="Foto"><button type="button" class="close" data-t="close">Chiudi</button><img alt=""><button type="button" class="prev" aria-label="Foto precedente">‹</button><button type="button" class="next" aria-label="Foto successiva">›</button></dialog>
+
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
